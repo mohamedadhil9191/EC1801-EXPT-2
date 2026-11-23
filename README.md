@@ -21,11 +21,13 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
+<img width="444" height="262" alt="Screenshot 2026-11-23 131725" src="https://github.com/user-attachments/assets/d8ec5722-7e75-4137-b722-319088bf66f7" />
 
 # **Test Bench Program**
 
 
 
+<img width="827" height="572" alt="image" src="https://github.com/user-attachments/assets/4959e147-3ce0-4822-97c9-3e9b21c2c41f" />
 
  
 <img width="940" height="318" alt="image" src="https://github.com/user-attachments/assets/8a343bdb-ffb4-4aac-8b88-cf59eca374a8" />
@@ -79,26 +81,6 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 Output
 # OUTPUT
 
+<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/dcbb2072-8a08-4b03-a32f-750535684b4b" />
 
  
-# Viva-Voce Questions
-
-•	What is a logic gate?
-
-•	What are the basic logic gates in digital electronics?
-
-•	What is the Boolean expression for an AND gate? An OR gate? A NOT gate?
-
-•	Why is the NOT gate also called an inverter?
-
-•	What is a universal gate, and how can NAND/NOR realize AND, OR, and NOT?
-
-•	What is the purpose of a Verilog testbench?
-
-•	Why is a VCD file generated?
-
-•	What is the purpose of ./simv?
-•	What is the purpose of DVE?
-•	What is the difference between simulation and synthesis?
-•	What is the difference between $dumpfile and $dumpvars?
-
