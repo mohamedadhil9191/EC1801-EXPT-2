@@ -21,13 +21,28 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
-<img width="444" height="262" alt="Screenshot 2026-11-23 131725" src="https://github.com/user-attachments/assets/d8ec5722-7e75-4137-b722-319088bf66f7" />
+   // gedit basic_gates.v
+   
+   module basic_gates (
+       input  wire a,
+       input  wire b,
+       output wire y_and,
+       output wire y_or,
+       output wire y_not
+   );
+   
+       assign y_and = a & b;   // AND gate
+       assign y_or  = a | b;   // OR gate
+       assign y_not = ~a;      // NOT gate (inverter)
+   
+   endmodule
+
 
 # **Test Bench Program**
+    
 
 
 
-<img width="827" height="572" alt="image" src="https://github.com/user-attachments/assets/4959e147-3ce0-4822-97c9-3e9b21c2c41f" />
 
  
 <img width="940" height="318" alt="image" src="https://github.com/user-attachments/assets/8a343bdb-ffb4-4aac-8b88-cf59eca374a8" />
